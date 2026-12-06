@@ -330,8 +330,8 @@ wheels = [
 
 [[package]]
 name = "pkm-framework"
-version = "0.3.2"
-source = { git = "https://github.com/Seika139/pkm-framework.git?tag=v0.3.2#5d4679a8d8abe58c92bfdf0b3eac98b54d7f0fe6" }
+version = "0.3.3"
+source = { git = "https://github.com/Seika139/pkm-framework.git?tag=v0.3.3#bba6cfcd0f86b4278a7a6bbdabb472971e9c440b" }
 dependencies = [
     { name = "mcp" },
 ]
@@ -345,7 +345,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "pkm-framework", git = "https://github.com/Seika139/pkm-framework.git?tag=v0.3.2" }]
+requires-dist = [{ name = "pkm-framework", git = "https://github.com/Seika139/pkm-framework.git?tag=v0.3.3" }]
 
 [[package]]
 name = "pycparser"
